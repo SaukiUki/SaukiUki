@@ -1,4 +1,4 @@
-<h1>Hey I am Sauki Uki</h1>
+<h1>Hey I am Sauki Uki Fullstack Developer</h1>
 <p>Passionate about crafting dynamic web experiences with Next.js ⚙️ and exploring the limitless world of Python 🐍.</p>
 <h2>🚀 Languages and Tools I Use</h2>
 <p><a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="42" height="42" /></a>
